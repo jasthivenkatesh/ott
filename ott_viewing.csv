@@ -1,0 +1,13 @@
+view_date,title,device,watch_minutes,starts,completions
+2026-12-05,Match A,Smart TV,12000,400,110
+2026-12-05,Match A,Mobile,5500,240,40
+2026-12-06,Match A,Smart TV,8500,220,75
+2026-12-06,Match A,Mobile,4000,140,25
+2026-12-05,Match B,Smart TV,7200,210,130
+2026-12-05,Match B,Mobile,3900,150,65
+2026-12-06,Match B,Smart TV,4500,140,65
+2026-12-06,Match B,Mobile,2400,100,40
+2026-12-05,Match C,Smart TV,11000,420,180
+2026-12-05,Match C,Mobile,4800,260,90
+2026-12-06,Match C,Smart TV,5800,220,90
+2026-12-06,Match C,Mobile,0,0,0
